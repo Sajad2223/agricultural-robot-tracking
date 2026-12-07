@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": "Build and export a DWM1001-DEV battery enclosure for a 1/4-20 camera tripod.",
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
